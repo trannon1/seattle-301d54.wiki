@@ -1,0 +1,1 @@
+Forms allow the user to send and POST data from the front-end. This allows the user to enter information that will get sent to the server and as a result, have JavaScript that will perform actions on that data sent from the front-end. In general, this is used to send information that will be saved and used to create an object based on that information.
