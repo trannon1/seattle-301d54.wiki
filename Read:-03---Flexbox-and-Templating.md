@@ -1,0 +1,3 @@
+Handlerbars is a great tool that allows for template placeholders on html pages. This allows the user to create functions that directly injects inputs into those placeholders if designated by a function. These placeholders can be designated as any string. 
+
+Flex is an automated system in css which "flexes" the page, changing the positions automatically to fit in the viewport. This can be difficult to implement when the coder wants very specific dimensions to the elements, as the flex elements can sometimes push other elements down, making the web page even more disorganized. Outside of those few cases, flex makes aligning items very easy and simplistic, as most of the behavior is automated and can be changed via css, such as align-content: flex-start.
