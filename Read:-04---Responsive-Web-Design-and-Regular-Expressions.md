@@ -1,0 +1,3 @@
+Grid is similar to flex in behavior, but differs in that it is much more specific and allows the user to define the behavior much better. The difference between flex and grid is similar to mac and windows, where one is user friendly but does not allow custom behavior, while the other allows more complex behavior. In grid, you have to define the positioning of the grid and specify which grid space the element will occupy.
+
+Regex is a filter that only allows input of specific strings. This is integral to checking for specific input such as phone numbers, pins, or searching for words by filtering every other word. 
