@@ -1,0 +1,3 @@
+A pure function is a function that will always output the same results given the same arguments. In general, this refers to functions that have any information needed either initialized in the function or taken from an argument and none of the data can be randomized. In other words, none of the variables in the function refers to variables existing outside the function except for given arguments. 
+Higher-Order functions are functions that take a function as an argument or returns a function as the result. Examples are filter, map, and reduce, all which have implicit behavior and take functions as argument, returning the result defined by the function.
+Refactoring is important because it improves readability and efficiency of the code.
